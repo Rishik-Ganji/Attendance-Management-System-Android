@@ -1,0 +1,78 @@
+package fourth_year_subjects_javafiles;
+
+import android.annotation.SuppressLint;
+import android.app.DatePickerDialog;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.widget.Button;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.amanagement.R;
+
+import java.util.Calendar;
+
+public class EngineeringEconomicsAndFinancialMathematicsActivity extends AppCompatActivity {
+
+    private Button[] studentButtons = new Button[80];
+    private boolean[] isPresent = new boolean[80];
+    private TextView txtSelectedDate;
+    private Button btnSubmit;
+
+    @SuppressLint("MissingInflatedId")
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_engineering_economics_and_financial_mathematics);
+
+        txtSelectedDate = findViewById(R.id.txtSelectedDate);
+        txtSelectedDate.setOnClickListener(v -> showDatePicker());
+
+        btnSubmit = findViewById(R.id.btnSubmit);
+        btnSubmit.setOnClickListener(v -> submitData());
+
+        // Initialize student buttons
+        for (int i = 0; i < 80; i++) {
+            String buttonID = "student" + (i + 1);
+            int resID = getResources().getIdentifier(buttonID, "id", getPackageName());
+
+            if (resID != 0) {
+                studentButtons[i] = findViewById(resID);
+                isPresent[i] = false; // default to Absent
+                studentButtons[i].setBackgroundColor(Color.RED);
+
+                int finalI = i;
+                studentButtons[i].setOnClickListener(v -> toggleAttendance(finalI));
+            }
+        }
+    }
+
+    private void showDatePicker() {
+        Calendar calendar = Calendar.getInstance();
+        int year = calendar.get(Calendar.YEAR);
+        int month = calendar.get(Calendar.MONTH);
+        int day = calendar.get(Calendar.DAY_OF_MONTH);
+
+        DatePickerDialog datePickerDialog = new DatePickerDialog(this, (view, year1, month1, dayOfMonth) -> {
+            String selectedDate = dayOfMonth + "/" + (month1 + 1) + "/" + year1;
+            txtSelectedDate.setText(selectedDate);
+        }, year, month, day);
+
+        datePickerDialog.show();
+    }
+
+    private void toggleAttendance(int index) {
+        if (isPresent[index]) {
+            studentButtons[index].setBackgroundColor(Color.RED);
+        } else {
+            studentButtons[index].setBackgroundColor(Color.GREEN);
+        }
+        isPresent[index] = !isPresent[index];
+    }
+
+    private void submitData() {
+        Toast.makeText(this, "Student data has been uploaded", Toast.LENGTH_SHORT).show();
+    }
+}

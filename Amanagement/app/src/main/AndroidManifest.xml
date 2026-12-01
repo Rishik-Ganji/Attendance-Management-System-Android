@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Amanagement"
+        tools:targetApi="31">
+        <activity
+            android:name="fourth_year_subjects_javafiles.ForeignLanguageStudiesActivity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.EngineeringEconomicsAndFinancialMathematicsActivity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.EwasteManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.MobileComputingActivity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.SatelliteCommunicationActivity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.Microwave_Engineering"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.ComputerNetworksActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.MicrocontrollerAndMicroprocessorActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.InternetOfThingsActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.DigitalCommunicationActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.AntennaWavePropagationActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.AnalogCommunicationActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.ControlSystemEngineeringActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.ArtificialIntelligenceAndMachineLearningActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.PowerElectronicsActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.DigitalSignalProcessingActivity"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.ElectromagneticFieldTheoryActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.NetworkTheoryActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.BasicHumanRightsActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.ProbabilityAndRandomProcessActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.PythonProgrammingActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.SignalAndSystemActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.DigitalElectronicsActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.ElectronicsMachineEngineeringActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Amanagement" />
+        <activity
+            android:name="second_year_subjects_javafiles.ElectronicsDevicesAndCircuitActivity"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.Mathematics3Activity"
+            android:exported="false" />
+        <activity
+            android:name="fourth_year_subjects_javafiles.entc_fourth_year_subjects"
+            android:exported="false" />
+        <activity
+            android:name="third_year_subjects_javafiles.entc_third_year_subjects"
+            android:exported="false" />
+        <activity
+            android:name="second_year_subjects_javafiles.entc_second_year_subjects"
+            android:exported="false" />
+        <activity
+            android:name=".Logout"
+            android:exported="false" />
+        <activity
+            android:name=".CivilFourthYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CivilThirdYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CivilSecondYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MechanicalFourthYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MechanicalThirdYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MechanicalSecondYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ENTCFourthYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ENTCThirdYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ENTCSecondYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CSEFourthYear"
+            android:exported="false" />
+        <activity
+            android:name=".CSEThirdYear"
+            android:exported="false" />
+        <activity
+            android:name=".CSESecondYear"
+            android:exported="false" />
+        <activity
+            android:name=".CivilYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MechanicalYearActivity"
+            android:exported="false" />
+        <activity
+            android:name="ENTC_year_javafiles.ENTCYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CSEYearActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Civil"
+            android:exported="false" />
+        <activity
+            android:name=".mechanical"
+            android:exported="false" />
+        <activity
+            android:name=".CSE"
+            android:exported="false" />
+        <activity
+            android:name=".ENTC"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
